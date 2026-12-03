@@ -1,4 +1,4 @@
-SimplyCAD Pro - pubblicazione su GitHub Pages (v34.15)
+SimplyCAD Pro - pubblicazione su GitHub Pages (v34.16)
 
 Contenuto (vanno caricati tutti, senza rinominarli e SENZA cartelle intorno):
   index.html  sw.js  manifest.webmanifest  icon-192.png  icon-512.png  icon-maskable.png  README.md
@@ -566,6 +566,13 @@ NOVITÀ v29.0
 - Finestre e pannelli: tutti con la maniglia ⠿⠿⠿ in cima e lo stesso aspetto; si riaprono nell'ultima posizione
   in cui li hai lasciati e, se coprirebbero il punto appena toccato, si aprono dall'altra parte dello schermo.
   Doppio tocco sulla maniglia: posizione iniziale.
+
+NOVITÀ v34.16 (Ridimensiona: ogni lato degli stessi cm)
+- Con «cm» ogni lato si riduce (o si allunga) degli stessi cm: un tavolo 120 × 60 ridotto di 10 diventa 110 × 50.
+  Nelle aree il bordo rientra parallelo (un'area 400 × 300 ridotta di 10 diventa 390 × 290, anche se è a L).
+  Se il lato più corto non basta, il comando avvisa e non cambia niente. La % resta la riduzione in proporzione.
+- Ridimensiona si trova anche nel menu Modifica, in ⋯ della barra di modifica, in Cerca comando (Ctrl+K)
+  e come comando scritto «ridimensiona».
 
 NOVITÀ v34.15 (correzione Annulla con i sanitari)
 - Con un WC o altri sanitari nel progetto (impianto idraulico automatico) Annulla si bloccava:
